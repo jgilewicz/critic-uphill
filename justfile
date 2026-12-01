@@ -22,10 +22,6 @@ lint-check:
 types:
     uv run ty check src
 
-# unit tests (CPU)
-test *args:
-    uv run pytest -q {{args}}
-
 # everything: lint-check, types
 check: lint-check types
 
