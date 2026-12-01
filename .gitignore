@@ -18,8 +18,8 @@ wandb/
 
 stan.md
 
-# wandb history caches, refetched by the analysis scripts
-experiments/*/cache/full/
+# local experiment scripts and caches
+experiments/
 
 # local copies of PD checkpoints (offline measures)
 data/
