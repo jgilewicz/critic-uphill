@@ -95,18 +95,6 @@ src/
 
 Module-level detail: [docs/architecture.md](docs/architecture.md). Training options and Hydra keys: [docs/training.md](docs/training.md).
 
-## Citation
-
-To be filled at submission.
-
-```bibtex
-@misc{critic_uphill,
-  title  = {TODO},
-  author = {TODO},
-  year   = {TODO}
-}
-```
-
 ## License
 
 - No top-level license file yet.
